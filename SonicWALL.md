@@ -1,4 +1,4 @@
-1.  [Sonicwall-registrieren](#Sonicwall-registrieren)
+1.  [Sonicwall-registrieren1](#Sonicwall-registrieren)
 2.  Lizenzen manuell importieren
 3.  Grundkonfiguration Sonicwall
 4.  Interfaces Zonen DHCP
@@ -12,5 +12,5 @@
 12. NetExtender
 
 
-[Sonicwall-registrieren](#Sonicwall-registrieren)
+[Sonicwall-registrieren1](#Sonicwall-registrieren)
 
