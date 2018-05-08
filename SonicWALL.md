@@ -17,6 +17,11 @@ GitHub offers plans for both private repositories and free accounts[5] which are
 
 
 [Sonicwall-registrieren](#Sonicwall-registrieren)<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 [Lizenzen-manuell-importieren](#Lizenzen-manuell-importieren)<br>
 Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal synchronisiert werden. In diesem Fall müssen die Lizenzschlüssel manuell importiert werden. 
 
