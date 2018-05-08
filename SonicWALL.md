@@ -1,4 +1,3 @@
-
 1.  [Sonicwall-registrieren](#place2)
 2.  Lizenzen-manuell-importieren
 3.  Grundkonfiguration Sonicwall
