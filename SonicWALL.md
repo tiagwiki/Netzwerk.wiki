@@ -1,5 +1,5 @@
 1.  [Sonicwall-registrieren](#Sonicwall-registrieren)
-2.  Lizenzen-manuell-importieren
+2.  [Lizenzen-manuell-importieren](#Lizenzen-manuell-importieren)
 3.  Grundkonfiguration Sonicwall
 4.  Interfaces Zonen DHCP
 5.  Objekte 
