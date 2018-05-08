@@ -17,7 +17,7 @@ GitHub offers plans for both private repositories and free accounts[5] which are
 
 
 [Sonicwall-registrieren](#Sonicwall-registrieren)<br>
-[Lizenzen-manuell-importieren](#Lizenzen-manuell-importieren)
+[Lizenzen-manuell-importieren](#Lizenzen-manuell-importieren)<br>
 Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal synchronisiert werden. In diesem Fall müssen die Lizenzschlüssel manuell importiert werden. 
 
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
