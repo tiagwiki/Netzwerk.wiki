@@ -1,4 +1,4 @@
-1.  [Sonicwall-registrieren](#Sonicwall-registrieren)
+1.  [Sonicwall registrieren](#Sonicwall registrieren)
 2.  Lizenzen-manuell-importieren
 3.  Grundkonfiguration Sonicwall
 4.  Interfaces Zonen DHCP
@@ -16,5 +16,5 @@ GitHub (originally known as Logical Awesome LLC)[3] is a web-based hosting servi
 GitHub offers plans for both private repositories and free accounts[5] which are commonly used to host open-source software projects.[6] As of April 2017, GitHub reports having almost 20 million users and 57 million repositories,[7] making it the largest host of source code in the world.[8]
 
 
-[Sonicwall-registrieren](#Sonicwall-registrieren)
+[Sonicwall registrieren](#Sonicwall registrieren)
 
