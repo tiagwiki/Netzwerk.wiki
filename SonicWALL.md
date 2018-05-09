@@ -291,11 +291,23 @@ BILD
 ## <a name="there_you_go9"></a>9.  Protokolle auswerten mit Netflow
 
 <br>
+Wichtig: NetFlow verbrauch auf der Firewall und auf der Remote Probe viel Rechenleistung und Bandbreite. Nich über VPN verwenden!!!
 <br>
+### Voraussetzung
+* Sonicwall mit Lizenzierten AppFlow Service
+* Remote Probe mit Windows Firewall Port 2055 geöffnet
 <br>
+### 1. Sonicwall Konfiguration
 <br>
+Öffne den Verzeichnisbaum AppFlow -> Flow Reporting und gehe auf den Reiter External Collector. Aktiviere den Collector und gib die IP Adresse und den Port der Remote Probe an, die diese Daten empfängt. Protokoll: UDP!
 <br>
+BILD
 <br>
+### 2. Remote Probe <br>
+Konfiguriere den NetFlow Connector auf der Remote Probe. Hier gehts zur Anleitung. <br>
+
+### 3. Messen <br>
+Der Netflow Sensor sammelt nun alle Daten ein, die die Firewall passieren.
 <br>
 <br>
 
