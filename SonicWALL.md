@@ -64,6 +64,7 @@ BILD
 Neue Zonen konfigurieren/Regeln setzen.
 Network -> Zone
 <br>
+https://wiki.teleinformatik.ch/wiki/files/download/a9e4171a-56fa-404f-a4a6-cb18c38d1490
 BILD
 <br>
 
