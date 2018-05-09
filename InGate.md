@@ -12,8 +12,6 @@
 <br>
 <br>
 <br>
-<br>
-<br>
 
 ### <a name="there_you_go"></a>1.  Vergabe Login und IP
 
