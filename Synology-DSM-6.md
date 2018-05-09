@@ -16,7 +16,7 @@
 <br>
 
 
-### Troubleshooting
+# Troubleshooting
 
 ## [1. SSD Cache entfernen](#there_you_go3)
 
@@ -29,29 +29,25 @@
 
 <br>
 
-### <a name="there_you_go4"></a>2.  Synology migrieren
+## <a name="there_you_go4"></a>2.  Synology migrieren
 
 <br>
 
 
-## Hyperbackup
+# Hyperbackup
 
-### [1. Backup konfigurieren](#tere_you_go5)
-### [2. Backup Benachrichtigung konfigurieren](#there_you_go6)
-
-<br>
-<br>
-
-### <a name="there_you_go5"></a>1.  Backup konfigurieren
+## [1. Backup konfigurieren](#tere_you_go5)
+## [2. Backup Benachrichtigung konfigurieren](#there_you_go6)
 
 <br>
 <br>
 
-### <a name="there_you_go6"></a>2.  Backup Benachrichtigung konfigurieren
+## <a name="there_you_go5"></a>1.  Backup konfigurieren
 
 <br>
 <br>
 
+## <a name="there_you_go6"></a>2.  Backup Benachrichtigung konfigurieren
 
-
-
+<br>
+<br>
