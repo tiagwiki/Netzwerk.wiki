@@ -79,6 +79,14 @@
 
 <br>
 
+### <a name="there_you_go14"></a>4.  UniFI Frequenzspektrum scannen
+
+<br>
+
+### <a name="there_you_go15"></a>5.  UniFI SSH Zugriff
+
+<br>
+
 
 Herstellerwebseite
 https://www.ubnt.com
