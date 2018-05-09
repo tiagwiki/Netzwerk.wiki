@@ -232,18 +232,10 @@ Life will be much easier if you use the following settings in IPSecuritas’ Opt
 Checked: IPSec DOI, SIT_IDENTITY_ONLY, Initial Contact, Local IP in Remote Network, Generate Policy, Request Certificate, Verify Certificate, Send Certificate, Unique SAs, IKE Fragmentation
 Unchecked: Verify Identifier, Enable MODE_CFG, Disable collision check, Support Proxy, Passive, Enable Connection Check
 NAT-T should be set to Disable.
-
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-
 ### <a name="there_you_go8"></a>8.  Sonicwall mit Gemalto Radius verbinden
-
-<br>
 <br>
 <br>
 <br>
