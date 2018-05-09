@@ -64,7 +64,6 @@ BILD
 Neue Zonen konfigurieren/Regeln setzen.
 Network -> Zone
 <br>
-https://wiki.teleinformatik.ch/wiki/files/download/a9e4171a-56fa-404f-a4a6-cb18c38d1490
 BILD
 <br>
 
@@ -76,7 +75,7 @@ Network -> Interfaces
 BILD
 <br>
 
-Netzwerk Deaktiviere dein WLAN und lasse Dir über DHCP UBS ETH. eine entsprechende IP zuweisen
+Netzwerk deaktiviere dein WLAN und lasse Dir über DHCP UBS ETH. eine entsprechende IP zuweisen
 
 
 Add Interface-> Gaeste_Wlan
