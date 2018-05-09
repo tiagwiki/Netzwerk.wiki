@@ -1,5 +1,5 @@
-1.  [sonicwall registrieren](#sonicwall-registrieren)
-2.  [lizenzen manuell importieren](#lizenzen-manuell-importieren)
+1.  Sonicwall registrieren<a href=#sonicwallregistrieren</a> 
+2.  [Lizenzen manuell importieren](#lizenzen-manuell-importieren)
 3.  [Grundkonfiguration Sonicwall](#Grundkonfiguration-Sonicwall)
 4.  [Interfaces Zonen DHCP](#Interfaces-Zonen-DHCP)
 5.  [Objekte](#Objekte) 
@@ -10,6 +10,7 @@
 10. [Fernzugriff TIAG](#Fernzugriff-TIAG)
 11. [Sonicwall Einstellungen für VoIP](#Sonicwall-Einstellungen-für-VoIP)
 12. [NetExtender](#NetExtender)
+[Take me there](#there_you_go)
 
 
 <br>
@@ -32,13 +33,13 @@
 <br>
 <br>
 <br>
-
-<a>sonicwall registrieren href="#lizenzen-manuell-importieren"</a>
+<a name="there_you_go"></a>Take me there
+<a name="sonicwallregistrieren"></a>
 Sonicwall registrieren
 <br>
 <br>
 <br>
-[Lizenzen manuell importieren (#Lizenzen-manuell-importieren)]<br>
+[lizenzen-manuell-importieren] <br>
 Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal synchronisiert werden. In diesem Fall müssen die Lizenzschlüssel manuell importiert werden. 
 
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
