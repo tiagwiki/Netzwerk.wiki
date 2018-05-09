@@ -27,6 +27,34 @@
 
 <br>
 
+### <a name="there_you_go4"></a>4.   UniFI Access Point anderer Site zuweisen
+
+<br>
+
+### <a name="there_you_go5"></a>5.  UniFI Access Point aus Site entfernen
+
+<br>
+
+### <a name="there_you_go6"></a>6.  UniFI Map erstellen
+
+<br>
+
+### <a name="there_you_go7"></a>7.  UniFI Topology
+
+<br>
+
+### <a name="there_you_go8"></a>8.  UniFI Switch Grundkonfiguration
+
+<br>
+
+### <a name="there_you_go9"></a>9.  UniFI Gateway Grundkonfiguration
+
+<br>
+
+### <a name="there_you_go10"></a>10. UniFI Controller als Dienst konfigurieren
+
+<br>
+
 
 ## Tipps und Troubleshooting
 
