@@ -332,11 +332,74 @@ Der Netflow Sensor sammelt nun alle Daten ein, die die Firewall passieren.
 ## <a name="there_you_go11"></a>11. Sonicwall Einstellungen für VoIP
 
 <br>
+
+### Inhalt
+
 <br>
+1. Generelle Einstellungen
 <br>
+2. Ext. VoIP Provider
 <br>
+3. Intern VoIP oder separate VoIP Zone
+
 <br>
+
+### 1. Generelle Einstellungen
+
 <br>
+VoIP -> Settings konsistentes NAT aktivieren
+<br>
+BILD
+<br>
+Firewall Settings -> BWM -> Bandwith Management Type -> Advanced
+<br>
+BILD
+<br>
+Firewall -> Bandwith Objects erstelle ein neues Bandbreitenobjekt entsprechende der benötigten Bandbreite. Faustformel ist 200kbps pro Sprachkanal als Garantierte Bandbreite und x1.5 für den maximalen Durchsatz.
+<br>
+BILD
+<br>
+Network -> Address Objects erstelle Adressobjekte für die SIP Server gem. Liste der jeweiligen Anbieter.
+<br>
+BILD
+<br>
+Network -> Address Groups fasse die Adressobjekte in eine Gruppe zusammen
+<br>
+BILD
+<br>
+Network -> Service Objects erstelle Serviceobjekte für die SIP Server gem. Liste der jeweiligen Anbieter.
+<br>
+BILD
+<br>
+Network -> Service Groups fasse die Adressobjekte in eine Gruppe zusammen
+<br>
+BILD
+<br>
+
+### 2. Ext. Provider und Trunk
+
+<br>
+Firewall -> Access Roules erstelle eine WAN zu LAN  Firewallregel für den SIP Provider
+<br>
+BILD
+<br>
+BILD
+<br>
+BILD
+<br>
+
+### 3. Intern VoIP oder separate VoIP Zone
+
+<br>
+Firewall -> Access Rules erstelle eine VPN zu LAN  und LAN zu VPN Firewallregel auf beiden Seiten des VPNs!!
+<br>
+BILD
+<br>
+BILD
+<br>
+Bandbreiten Beschränkung nur auf einer Firewall Regel aktivieren!!!!
+<br>
+BILD
 <br>
 <br>
 
