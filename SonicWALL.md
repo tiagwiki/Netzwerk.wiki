@@ -92,10 +92,25 @@ BILD
 ### <a name="there_you_go5"></a>5.  Objekte
 
 <br>
+Network -> Adress Objects -> Add
 <br>
+Wähle die nun benenende Zone aus und denTyp/bennen den Host.
 <br>
+BILD
 <br>
+Test Übung für Objekte einer Gruppe hinzuzufügen.
+Erstelle zuerst ein Objekt : network -> services ....Maske ausfüllen mit den gewünschten Anforderungen
+ - ,mit ok bestätigen
+
 <br>
+BILD
+<br>
+Erstellen einer Service Group.
+Network -> Services -> Service Groups.....Maske Ausfüllen.....Service Objekte Auswählen(hier z.B ->FTP ->)
+,mit ->ok Bestätigen
+
+<br>
+BILD
 <br>
 <br>
 
