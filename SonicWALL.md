@@ -24,6 +24,7 @@
 <br>
 
 <a name="there_you_go"></a>Sonicwall registrieren
+<a name="there_you_go2"></a>Lizenzen manuell importieren
 <br>
 <br>
 <br>
