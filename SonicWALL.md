@@ -33,7 +33,7 @@
 <br>
 
 
-[Sonicwall registrieren]<br>
+Sonicwall registrieren
 <br>
 <br>
 <br>
