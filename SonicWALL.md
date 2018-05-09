@@ -25,15 +25,28 @@
 Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal synchronisiert werden. In diesem Fall müssen die Lizenzschlüssel manuell importiert werden. 
 <br>
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
+<br>
+BILD
+<br>
+Die Lizenzschlüssel werden in einem Hashwert angezeigt, der alle Lizenzen dieser Firewall enthält. Kopiere diesen Schlüssel.
+<br>
+BILD
+<br>
+Gehe anschliessend in der Sonicwall under System -> Licenses und kopiere den Schlüssel unten in das grosse Feld.
+<br>
+BILD
+<br>
+Kontrolliere anschliessend unter System -> Status ob die Lizenzen korrekt übernommen wurden.
+<br>
+BILD
+<br>
+
+
 
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
 
 ### <a name="there_you_go3"></a>3.  Grundkonfiguration Sonicwall
 
