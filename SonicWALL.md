@@ -331,8 +331,6 @@ Der Netflow Sensor sammelt nun alle Daten ein, die die Firewall passieren.
 
 ## <a name="there_you_go11"></a>11. Sonicwall Einstellungen für VoIP
 
-<br>
-
 ### Inhalt
 
 <br>
