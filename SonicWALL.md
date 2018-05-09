@@ -1,5 +1,5 @@
 1.  [Sonicwall registrieren](#there_you_go)
-2.  [Lizenzen manuell importieren](#there_you_go)
+2.  [Lizenzen manuell importieren](#there_you_go2)
 3.  [Grundkonfiguration Sonicwall](#Grundkonfiguration-Sonicwall)
 4.  [Interfaces Zonen DHCP](#Interfaces-Zonen-DHCP)
 5.  [Objekte](#Objekte) 
@@ -22,27 +22,15 @@
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
 <a name="there_you_go"></a>Sonicwall registrieren
-<br>
-<br>
-<br>
-<br>
-<br>
 <br>
 <br>
 <br>
 
 [Sonicwall registrieren](#there_you_go)
+[Lizenzen manuell importieren](#there_you_go2)
+
 <a name="there_you_go"></a>Take me there
 <a name="sonicwallregistrieren"></a>
 Sonicwall registrieren
