@@ -59,27 +59,38 @@
 ## Tipps und Troubleshooting
 
 
-### [UniFI Statistics](#there_you_go11)
-### [UniFI Clients](#there_you_go12)
-### [UniFI Insights](#there_you_go13)
-### [UniFI Frequenzspektrum scannen](#there_you_go14)
-### [UniFI SSH Zugriff](#there_you_go15)
+### [1. UniFI Statistics](#there_you_go11)
+### [2. UniFI Clients](#there_you_go12)
+### [3. UniFI Insights](#there_you_go13)
+### [4. UniFI Frequenzspektrum scannen](#there_you_go14)
+### [5. UniFI SSH Zugriff](#there_you_go15)
 
 <br>
 
-### <a name="there_you_go11"></a>11. UniFI Statistics
+### <a name="there_you_go11"></a>1. UniFI Statistics
 
 <br>
 
-### <a name="there_you_go12"></a>12. UniFI Clients
+### <a name="there_you_go12"></a>2. UniFI Clients
 
+<br>
+
+### <a name="there_you_go13"></a>3. UniFI Insights
+
+<br>
+
+### <a name="there_you_go14"></a>4. UniFI Frequenzspektrum scannen
+
+<br>
+
+### <a name="there_you_go15"></a>5. UniFI SSH Zugriff
+
+<br>
 <br>
 
 
 
+## Herstellerwebseite
 
 
-
-Herstellerwebseite
-
-https://www.ubnt.com
+### https://www.ubnt.com
