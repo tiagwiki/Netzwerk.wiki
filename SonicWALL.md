@@ -1,5 +1,5 @@
-1.  [Sonicwall registrieren](#Sonicwall-registrieren)
-2.  [Lizenzen manuell importieren](#Lizenzen-manuell-importieren)
+1.  [sonicwall registrieren](#sonicwall-registrieren)
+2.  [lizenzen manuell importieren](#lizenzen-manuell-importieren)
 3.  [Grundkonfiguration Sonicwall](#Grundkonfiguration-Sonicwall)
 4.  [Interfaces Zonen DHCP](#Interfaces-Zonen-DHCP)
 5.  [Objekte](#Objekte) 
@@ -11,6 +11,7 @@
 11. [Sonicwall Einstellungen für VoIP](#Sonicwall-Einstellungen-für-VoIP)
 12. [NetExtender](#NetExtender)
 
+
 <br>
 <br>
 <br>
@@ -32,7 +33,7 @@
 <br>
 <br>
 
-<a>Sonicwall registrieren href="#Lizenzen-manuell-importieren"</a>
+<a>sonicwall registrieren href="#lizenzen-manuell-importieren"</a>
 Sonicwall registrieren
 <br>
 <br>
@@ -43,4 +44,3 @@ Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal 
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
 
 ![Bilddd](C:\Users\hdz\Desktop\wikii\bild.png)
-
