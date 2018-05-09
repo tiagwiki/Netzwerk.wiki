@@ -32,7 +32,7 @@
 <br>
 <br>
 
-
+<a>Sonicwall registrieren href="#Lizenzen-manuell-importieren"</a>
 Sonicwall registrieren
 <br>
 <br>
@@ -43,6 +43,4 @@ Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal 
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
 
 ![Bilddd](C:\Users\hdz\Desktop\wikii\bild.png)
-
-
 
