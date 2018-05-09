@@ -146,7 +146,9 @@ BILD
 ## <a name="there_you_go7"></a>7.  Sonicwall LDAP User Import von Mac Server
 
 <br>
+
 ### Setup the SonicWALL for Open Directory 
+
 <br>
 * Go to Users > Settings. <br>
 * Change the authentication method to “LDAP + Local Users” and click the Configure button. <br>
