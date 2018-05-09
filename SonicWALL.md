@@ -222,7 +222,9 @@ BILD
 * * “Trusted Users” > VPN Access tab. The Access List should have Firewalled Subnets in it. (Or whatever you’d like to 
     restrict them to.)<br>
 * Test.<br>
+
 ### VPN Client for OS X<br>
+
 This is outside the scope of this article, but I have had very good luck with the freeware IPSecuritas client, from Lobotomo Software. It’s an IPSec VPN client that supports XAUTH, which the SonicWALL uses.<br>
 
 ### IPSecuritas Settings – just to get you started<br>
