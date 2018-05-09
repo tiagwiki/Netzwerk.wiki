@@ -40,9 +40,6 @@ Kontrolliere anschliessend unter System -> Status ob die Lizenzen korrekt übern
 <br>
 BILD
 <br>
-
-
-
 <br>
 <br>
 <br>
