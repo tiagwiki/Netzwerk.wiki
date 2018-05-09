@@ -90,7 +90,4 @@
 
 ## Herstellerwebseite
 
-<br>
-
-
 ### https://www.ubnt.com
