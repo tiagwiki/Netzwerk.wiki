@@ -44,11 +44,6 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
 ### <a name="there_you_go4"></a>Interfaces Zonen DHCP
 
@@ -58,9 +53,6 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 
 ### <a name="there_you_go5"></a>Objekte
 
-<br>
-<br>
-<br>
 <br>
 <br>
 <br>
@@ -79,13 +71,10 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
-<br>
-<br>
+
 
 ### <a name="there_you_go7"></a>Sonicwall LDAP User Import von Mac Server
 
-<br>
-<br>
 <br>
 <br>
 <br>
