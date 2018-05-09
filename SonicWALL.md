@@ -1,4 +1,4 @@
-1.  Sonicwall registrieren<a href=#sonicwallregistrieren</a> 
+1.  [Sonicwall registrieren](#there_you_go)
 2.  [Lizenzen manuell importieren](#lizenzen-manuell-importieren)
 3.  [Grundkonfiguration Sonicwall](#Grundkonfiguration-Sonicwall)
 4.  [Interfaces Zonen DHCP](#Interfaces-Zonen-DHCP)
@@ -10,7 +10,6 @@
 10. [Fernzugriff TIAG](#Fernzugriff-TIAG)
 11. [Sonicwall Einstellungen für VoIP](#Sonicwall-Einstellungen-für-VoIP)
 12. [NetExtender](#NetExtender)
-[Take me there](#there_you_go)
 
 
 <br>
@@ -33,6 +32,7 @@
 <br>
 <br>
 <br>
+[Sonicwall registrieren](#there_you_go)
 <a name="there_you_go"></a>Take me there
 <a name="sonicwallregistrieren"></a>
 Sonicwall registrieren
