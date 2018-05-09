@@ -13,7 +13,7 @@
 
 <br>
 
-<img src="https://i0.wp.com/edtechchris.com/wp-content/uploads/2017/02/firewall.png?resize=563%2C353">
+<img src="https://www.teleinformatik.ch/wp-content/uploads/2016/03/logo-h40.jpg">
 
 Bild
 ![](https://i0.wp.com/edtechchris.com/wp-content/uploads/2017/02/firewall.png?resize=563%2C353)
