@@ -117,14 +117,31 @@ BILD
 ### <a name="there_you_go6"></a>6.  SSL/VPN
 
 <br>
+Network -> Adress Objects -> Add <br>
+
+Erstelle DHCP/SSL/VPN  <br>
+
+Zone Auswählen <br>
+
+Type = Range <br>
+
+Start und Stop IP Angeben <br>
 <br>
+BILD
 <br>
+DHCP/SSL/VPN Menue Anpassen
 <br>
+BILD
 <br>
-<br>
-<br>
+BILD
 <br>
 
+DNS Server kann zusätzlich Angegeben <br>
+Einstellungen Anpassen siehe Bild <br>
+<br>
+BILD
+<br>
+<br>
 
 ### <a name="there_you_go7"></a>7.  Sonicwall LDAP User Import von Mac Server
 
