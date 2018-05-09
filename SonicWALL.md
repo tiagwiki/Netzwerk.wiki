@@ -5,7 +5,7 @@
 ##   [5.  Objekte](#there_you_go5) 
 ##   [6.  SSL/VPN](#there_you_go6)
 ##   [7.  Sonicwall LDAP User Import von Mac Server](#there_you_go7)
-##   [8.  Sonicwall mit Gemalto Radius verbinden](#there_you_go_8)
+##   [8.  Sonicwall mit Gemalto Radius verbinden](#there_you_go8)
 ##   [9.  Protokolle auswerten mit Netflow](#there_you_go9)
 ##   [10. Fernzugriff TIAG](#there_you_go10)
 ##   [11. Sonicwall Einstellungen für VoIP](#there_you_go11)
