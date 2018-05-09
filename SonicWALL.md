@@ -64,6 +64,7 @@ BILD
 Neue Zonen konfigurieren/Regeln setzen.
 Network -> Zone
 <br>
+![](C:\Users\hdz\Desktop\wikii\Bild.JPG)
 BILD
 <br>
 
