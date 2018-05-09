@@ -40,7 +40,7 @@
 <br>
 <br>
 
-<a name="there_you_go3"></a>Lizenzen manuell importieren
+<a name="there_you_go3"></a>Grundkonfiguration Sonicwall
 
 <br>
 <br>
@@ -54,18 +54,17 @@
 <br>
 <br>
 <br>
-<a name="there_you_go4"></a>Lizenzen manuell importieren
+<a name="there_you_go4"></a>Interfaces Zonen DHCP
 <br>
 <br>
 <br>
 
-<a name="there_you_go5"></a>Lizenzen manuell importieren
+<a name="there_you_go5"></a>Objekte
 
 
-<a name="there_you_go6"></a>Lizenzen manuell importieren
+<a name="there_you_go6"></a>SSL/VPN
+
+<a name="there_you_go7"></a>Sonicwall LDAP User Import von Mac Server
 
 
-<a name="there_you_go7"></a>Lizenzen manuell importieren
-
-
-<a name="there_you_go8"></a>Lizenzen manuell importieren
+<a name="there_you_go8"></a>Sonicwall mit Gemalto Radius verbinden
