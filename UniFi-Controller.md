@@ -1,6 +1,5 @@
 ## TIAG Hosted Unifi Controller
 
-<br>
 
 ## [1.  UniFI Controller Grundkonfiguration neue Site einrichten](#there_you_go)
 ## [2.  UniFI Access Point mit Controller verbinden](#there_you_go2)
@@ -16,10 +15,20 @@
 <br>
 <br>
 
-
-## Tipps und Troubleshooting
+### <a name="there_you_go"></a>1.  UniFI Controller Grundkonfiguration neue Site einrichten
 
 <br>
+
+### <a name="there_you_go2"></a>2.  UniFI Access Point mit Controller verbinden
+
+<br>
+
+### <a name="there_you_go3"></a>3.   UniFI Access Point aktualisieren
+
+<br>
+
+
+## Tipps und Troubleshooting
 
 
 ### [UniFI Statistics](#there_you_go11)
