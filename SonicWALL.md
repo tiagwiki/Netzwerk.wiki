@@ -12,7 +12,7 @@
 ##   [12. NetExtender](#there_you_go12)
 
 <br>
-<img src="https://wiki.teleinformatik.ch/wiki/files/download/ffeb782a-67d6-4263-8ed4-da78b6ec2487">
+<img src="https://i0.wp.com/edtechchris.com/wp-content/uploads/2017/02/firewall.png?resize=563%2C353">
 <br>
 <br>
 
