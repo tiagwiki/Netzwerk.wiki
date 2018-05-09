@@ -1,15 +1,42 @@
-DSM Einstellungen
+## DSM Einstellungen
 
-1. Grundkonfiguration
-2. USV-Unterstützung aktivieren
+### [1. Grundkonfiguration](#there_you_go)
+### [2. USV-Unterstützung aktivieren](#there_you_go2)
+
+<br>
+<br>
+
+### <a name="there_you_go"></a>1.  Grundkonfiguration
+
+<br>
+
+### <a name="there_you_go2"></a>2.  USV-Unterstützung aktivieren
+
+<br>
+<br>
 
 
-Troubleshooting
+## Troubleshooting
 
-1. SSD Cache entfernen
-2. Synology Migrieren
+### [1. SSD Cache entfernen](#there_you_go3)
+### [2. Synology migrieren](#there_you_go4)
 
-Hyperbackup
+<br>
+<br>
 
-1. Backup Konfigurieren
-2. Backup Benachrichtigung konfigurieren
+### <a name="there_you_go3"></a>1.  SSD Cache entfernen
+
+<br>
+
+### <a name="there_you_go4"></a>2.  Synology migrieren
+
+<br>
+
+
+## Hyperbackup
+
+### [1. Backup Konfigurieren](#tere_you_go5)
+### [2. Backup Benachrichtigung konfigurieren](#there_you_go6)
+
+<br>
+<br>
