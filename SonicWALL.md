@@ -146,6 +146,75 @@ BILD
 ### <a name="there_you_go7"></a>7.  Sonicwall LDAP User Import von Mac Server
 
 <br>
+### Setup the SonicWALL for Open Directory <br>
+* Go to Users > Settings.
+* Change the authentication method to “LDAP + Local Users” and click the Configure button.
+* Use the following settings:
+* * Settings tab
+* * Name or IP address: (your LDAP server’s IP)
+* * Port Number: (leave alone)
+* * Server Timeout: 10 seconds
+* * Anonymous login: checked
+* * Protocol version: LDAP version 3
+* * Use TLS (SSL): checked
+* * Send LDAP ‘Start TLS’ request: unchecked
+* * Require valid certificate from server: unchecked
+* * Local certificate for TLS: None (I tried importing a self-signed CA cert but it doesn’t show up, not sure why. Actually nothing shows up here.)
+* * (Definitely you’ll want to import your self-signed cert. It’s in the main sidebar under Certificates.)
+* * Schema tab
+* * LDAP Schema: User defined
+* * User object class: posixAccount
+* * Login name attribute: uid
+* * Qualified login name attribute: uid
+* * User group membership attribute: (empty, only Active Directory uses this field)
+* * Framed IP address attribute: (empty, it has something to do with assigning a pre-defined IP address to VPN users)
+* * User group object class: posixGroup
+* * Member attribute: memberUid
+* * User ID radio button: checked
+* * Directory tab
+* * (NOTE: I’m going to use examples here.)
+* * Primary domain: dc=servername,dc=clientname,dc=com
+* * Example: dc=loopy,dc=limericks,dc=lan
+* * User tree for login to server: (empty, not needed for anonymous login)
+* * Trees containing users: cn=users,dc=servername,dc=clientname,dc=com
+* * Example: cn=users,dc=loopy,dc=limericks,dc=lan
+* * Trees containing user groups: cn=groups,dc=servername,dc=clientname,dc=com
+* * Example: cn=groups,dc=loopy,dc=limericks,dc=com
+* * ANOTHER NOTE: If you get an error about an LDAP schema mismatch, check the Primary Domain field. Either you should be using all DN-style syntax (e.g. cn=groups,dc=limericks,dc=com) or all AD-style syntax (e.g. limericks.com/Groups). Otherwise you’ll get this error if your fields are inconsistent.
+* * LDAP Users tab
+* * Allow only users listed locally: unchecked
+* * User group memberships can be set locally by duplicating LDAP user names: unchecked
+* * Default LDAP User Group: Everyone (but you can change depending on your security policy. I use Everyone because it’s nice and restricted.)
+* * NOTE: At this point, assuming you’ve applied the previous settings, when you click the Import User Groups button, you should see your OD groups.
+* * Import the desired groups. I made a group in Workgroup Manager called “VPN Users” (shortname: vpnusers) and imported it, along with OD Admins (shortname: admin) with this box. Just the two groups.
+* * LDAP Relay tab
+* * We ignore this tab.
+* * Test tab
+* * Enter the shortname of a user in OD, as well as their OD password. When you hit Test, you should receive a response.
+* * If you’ve defined groups correctly you’ll get a “Member of:” line with the groups they’re a member of (if any). I don’t think domain users will count.
+* Add privileged groups (e.g. vpnusers, admin) from your OD to your SonicWALL if you haven’t already. See the LDAP Users tab instructions above.
+* Edit your Group VPN policy to allow users in group “vpnusers” access to the VPN.
+* * Open your Group VPN policy (VPN > Settings > edit Group VPN policy)
+* * Click the Advanced tab.
+* * Require Authentication of VPN Clients via XAUTH: checked
+* * User Group for XAUTH Users: vpnusers (this is the group I made in Workgroup Manager; obviously just choose the one that will contain only people you want to have VPN access.)
+* * NOTE: What this basically does is only allow members of the group “vpnusers” to be seen by the SonicWALL’s XAUTH system. If someone isn’t a member of “vpnusers,” and they try to connect with the right PSK and their OD credentials, they’ll get a nice “XAUTH authentication failed” message, just as if you had deleted their local account on the SonicWALL.
+* Verify the SonicWALL groups are fine.
+* * Go to Users > Local Users and expand All LDAP Users. You’ll see two users: “Everyone” and “Trusted Users.” Edit each one:
+* * “Everyone” > VPN Access tab. There should be no entries under the Access List.
+* * “Trusted Users” > VPN Access tab. The Access List should have Firewalled Subnets in it. (Or whatever you’d like to restrict them to.)
+* Test.
+### VPN Client for OS X
+This is outside the scope of this article, but I have had very good luck with the freeware IPSecuritas client, from Lobotomo Software. It’s an IPSec VPN client that supports XAUTH, which the SonicWALL uses.
+
+### IPSecuritas Settings – just to get you started
+
+
+Life will be much easier if you use the following settings in IPSecuritas’ Options tab when connecting to the SonicWALL:
+Checked: IPSec DOI, SIT_IDENTITY_ONLY, Initial Contact, Local IP in Remote Network, Generate Policy, Request Certificate, Verify Certificate, Send Certificate, Unique SAs, IKE Fragmentation
+Unchecked: Verify Identifier, Enable MODE_CFG, Disable collision check, Support Proxy, Passive, Enable Connection Check
+NAT-T should be set to Disable.
+
 <br>
 <br>
 <br>
