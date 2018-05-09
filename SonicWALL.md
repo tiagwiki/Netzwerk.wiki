@@ -403,23 +403,32 @@ BILD
 
 ## <a name="there_you_go12"></a>12. NetExtender
 
-<br>
-
 ### NetExtender 8.6.260 (Bug)
 
 <br>
 
 Mit der NetExtender-Version 8.6.260 kann es unter Windows 10 vorkommen, dass der NE nach der Installation beschädigt ist. Folgende meldung erscheint:<br>
 "Damaged version of net extender detected on your system. Please re download net extender."
+
 <br>
+
 Dieses Problem wird wahrscheinlich durch ein fehlhaftes Zertifikat des Installationmediums verursacht. Dies verursacht, dass die Treiber für den virtuellen VPN Adapter nicht ordnungsgemäss installiert werden.
+
 <br>
+
 Ich hatte hier das Problem, dass nach der Beschädigung sich der NetExtender nicht deinstallieren lies. Der Support der SonicWall hat mir den NE Cleaner zur verfügung gestellt. Dieser soll angeblich alle Einträge & Verzeichnise von bereinigen. Bei mir hat dies jedoch nicht genützt. Während der Deinstallation via Systemsteureung -> Software hat sich der der Windows Explorer aughängt. Mit dem Task Manager musste dieser neugestartet werden. Dies hatte den Nachteil, dass die Deinstallation nie vollendet wurde. 
+
 <br>
+
 Lösung: 
+
 <br>
+
 Ich musste die Installation der Version 8.6.260 nochmals ausführen und danach die Option "Uninstall" ausführen. Dann war der NetExtender nicht mehr auf dem Computer installiert. 
+
 <br>
+
 Danach kann die Version 8.6.263 installiert werden. ACHTUNG: Dies ist keine offizeille Version, welche man im Moment unter my.sonicwall.com herunterladen kann. Deshalb sollte diese Version nur genutzt werden, wenn die obenstehende Fehlermeldung erscheint.
+
 <br>
 <br>
