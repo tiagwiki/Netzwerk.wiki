@@ -1,27 +1,27 @@
-### 1.  [Sonicwall registrieren](#there_you_go)
-### 2.  [Lizenzen manuell importieren](#there_you_go2)
-### 3.  [Grundkonfiguration Sonicwall](#there_you_go3)
-### 4.  [Interfaces Zonen DHCP](#there_you_go4)
-### 5.  [Objekte](#there_you_go5) 
-### 6.  [SSL/VPN](#there_you_go6)
-### 7.  [Sonicwall LDAP User Import von Mac Server](#there_you_go7)
-### 8.  [Sonicwall mit Gemalto Radius verbinden](#there_you_go_8)
-### 9.  [Protokolle auswerten mit Netflow](#there_you_go9)
-### 10. [Fernzugriff TIAG](#there_you_go10)
-### 11. [Sonicwall Einstellungen für VoIP](#there_you_go11)
-### 12. [NetExtender](#there_you_go12)
+###   [1.  Sonicwall registrieren](#there_you_go)
+###   [2.  Lizenzen manuell importieren](#there_you_go2)
+###   [3.  Grundkonfiguration Sonicwall](#there_you_go3)
+###   [4.  Interfaces Zonen DHCP](#there_you_go4)
+###   [5.  Objekte](#there_you_go5) 
+###   [6.  SSL/VPN](#there_you_go6)
+###   [7.  Sonicwall LDAP User Import von Mac Server](#there_you_go7)
+###   [8.  Sonicwall mit Gemalto Radius verbinden](#there_you_go_8)
+###   [9.  Protokolle auswerten mit Netflow](#there_you_go9)
+###   [10. Fernzugriff TIAG](#there_you_go10)
+###   [11. Sonicwall Einstellungen für VoIP](#there_you_go11)
+###   [12. NetExtender](#there_you_go12)
 
 <br>
 <br>
 <br>
 
-### <a name="there_you_go"></a>Sonicwall registrieren 
+### <a name="there_you_go"></a>1.  Sonicwall registrieren 
 
 <br>
 <br>
 <br>
 
-### <a name="there_you_go2"></a> Lizenzen manuell importieren <br>
+### <a name="there_you_go2"></a> 2.  Lizenzen manuell importieren <br>
 Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal synchronisiert werden. In diesem Fall müssen die Lizenzschlüssel manuell importiert werden. 
 <br>
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
@@ -35,7 +35,7 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 
-### <a name="there_you_go3"></a>Grundkonfiguration Sonicwall
+### <a name="there_you_go3"></a>3.  Grundkonfiguration Sonicwall
 
 <br>
 <br>
@@ -45,23 +45,13 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 
-### <a name="there_you_go4"></a>Interfaces Zonen DHCP
+### <a name="there_you_go4"></a>4.  Interfaces Zonen DHCP
 
 <br>
 <br>
 <br>
 
-### <a name="there_you_go5"></a>Objekte
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-### <a name="there_you_go6"></a>SSL/VPN
+### <a name="there_you_go5"></a>5.  Objekte
 
 <br>
 <br>
@@ -70,10 +60,8 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
-<br>
 
-
-### <a name="there_you_go7"></a>Sonicwall LDAP User Import von Mac Server
+### <a name="there_you_go6"></a>6.  SSL/VPN
 
 <br>
 <br>
@@ -84,7 +72,19 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 
-### <a name="there_you_go8"></a>Sonicwall mit Gemalto Radius verbinden
+
+### <a name="there_you_go7"></a>7.  Sonicwall LDAP User Import von Mac Server
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### <a name="there_you_go8"></a>8.  Sonicwall mit Gemalto Radius verbinden
 
 <br>
 <br>
@@ -97,7 +97,7 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 
-### <a name="there_you_go9"></a>Protokolle auswerten mit Netflow
+### <a name="there_you_go9"></a>9.  Protokolle auswerten mit Netflow
 
 <br>
 <br>
@@ -108,7 +108,7 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 
-### <a name="there_you_go10"></a>Fernzugriff TIAG
+### <a name="there_you_go10"></a>10. Fernzugriff TIAG
 
 <br>
 <br>
@@ -119,7 +119,7 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 
-### <a name="there_you_go11"></a>Sonicwall Einstellungen für VoIP
+### <a name="there_you_go11"></a>11. Sonicwall Einstellungen für VoIP
 
 <br>
 <br>
@@ -130,7 +130,7 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 
-### <a name="there_you_go12"></a>NetExtender
+### <a name="there_you_go12"></a>12. NetExtender
 
 <br>
 <br>
