@@ -146,23 +146,27 @@ BILD
 ### <a name="there_you_go7"></a>7.  Sonicwall LDAP User Import von Mac Server
 
 <br>
-### Setup the SonicWALL for Open Directory <br>
-* Go to Users > Settings.
-* Change the authentication method to “LDAP + Local Users” and click the Configure button.
-* Use the following settings:
-* * Settings tab
-* * Name or IP address: (your LDAP server’s IP)
-* * Port Number: (leave alone)
-* * Server Timeout: 10 seconds
-* * Anonymous login: checked
-* * Protocol version: LDAP version 3
-* * Use TLS (SSL): checked
-* * Send LDAP ‘Start TLS’ request: unchecked
-* * Require valid certificate from server: unchecked
-* * Local certificate for TLS: None (I tried importing a self-signed CA cert but it doesn’t show up, not sure why. Actually nothing shows up here.)
-* * (Definitely you’ll want to import your self-signed cert. It’s in the main sidebar under Certificates.)
-* * Schema tab
-* * LDAP Schema: User defined
+
+
+### Setup the SonicWALL for Open Directory 
+
+<br>
+* Go to Users > Settings. <br>
+* Change the authentication method to “LDAP + Local Users” and click the Configure button. <br>
+* Use the following settings:<br>
+* * Settings tab<br>
+* * Name or IP address: (your LDAP server’s IP)<br>
+* * Port Number: (leave alone)<br>
+* * Server Timeout: 10 seconds<br>
+* * Anonymous login: checked<br>
+* * Protocol version: LDAP version 3<br>
+* * Use TLS (SSL): checked<br>
+* * Send LDAP ‘Start TLS’ request: unchecked<br>
+* * Require valid certificate from server: unchecked<br>
+* * Local certificate for TLS: None (I tried importing a self-signed CA cert but it doesn’t show up, not sure why. Actually nothing shows up here.)<br>
+* * (Definitely you’ll want to import your self-signed cert. It’s in the main sidebar under Certificates.)<br>
+* * Schema tab<br>
+* * LDAP Schema: User defined<br>
 * * User object class: posixAccount
 * * Login name attribute: uid
 * * Qualified login name attribute: uid
