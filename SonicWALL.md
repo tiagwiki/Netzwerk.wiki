@@ -10,29 +10,21 @@
 ### 10. [Fernzugriff TIAG](#there_you_go10)
 ### 11. [Sonicwall Einstellungen für VoIP](#there_you_go11)
 ### 12. [NetExtender](#there_you_go12)
-<br>
-<br>
-<br>
-<a name="there_you_go"></a>Sonicwall registrieren 
+
 <br>
 <br>
 <br>
 
+### <a name="there_you_go"></a>Sonicwall registrieren 
+
+<br>
+<br>
+<br>
 
 ### <a name="there_you_go2"></a> Lizenzen manuell importieren <br>
 Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal synchronisiert werden. In diesem Fall müssen die Lizenzschlüssel manuell importiert werden. 
 <br>
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-<a name="there_you_go3"></a>Grundkonfiguration Sonicwall
 
 <br>
 <br>
@@ -42,16 +34,8 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<a name="there_you_go4"></a>Interfaces Zonen DHCP
-<br>
-<br>
-<br>
 
-<a name="there_you_go5"></a>Objekte
+### <a name="there_you_go3"></a>Grundkonfiguration Sonicwall
 
 <br>
 <br>
@@ -63,21 +47,16 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
+<br>
+<br>
 
-<a name="there_you_go6"></a>SSL/VPN
+### <a name="there_you_go4"></a>Interfaces Zonen DHCP
 
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<a name="there_you_go7"></a>Sonicwall LDAP User Import von Mac Server
 
+### <a name="there_you_go5"></a>Objekte
 
 <br>
 <br>
@@ -89,7 +68,8 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
-<a name="there_you_go8"></a>Sonicwall mit Gemalto Radius verbinden
+
+### <a name="there_you_go6"></a>SSL/VPN
 
 <br>
 <br>
@@ -101,7 +81,9 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
-<a name="there_you_go9"></a>Protokolle auswerten mit Netflow
+
+### <a name="there_you_go7"></a>Sonicwall LDAP User Import von Mac Server
+
 <br>
 <br>
 <br>
@@ -110,7 +92,11 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
-<a name="there_you_go10"></a>Fernzugriff TIAG
+<br>
+<br>
+
+### <a name="there_you_go8"></a>Sonicwall mit Gemalto Radius verbinden
+
 <br>
 <br>
 <br>
@@ -119,7 +105,11 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
-<a name="there_you_go11"></a>Sonicwall Einstellungen für VoIP
+<br>
+<br>
+
+### <a name="there_you_go9"></a>Protokolle auswerten mit Netflow
+
 <br>
 <br>
 <br>
@@ -128,7 +118,31 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 <br>
 <br>
-<a name="there_you_go12"></a>NetExtender
+
+### <a name="there_you_go10"></a>Fernzugriff TIAG
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### <a name="there_you_go11"></a>Sonicwall Einstellungen für VoIP
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### <a name="there_you_go12"></a>NetExtender
+
 <br>
 <br>
 <br>
