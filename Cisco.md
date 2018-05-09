@@ -28,5 +28,5 @@
 <br>
 <br>
 
-### <a name="there_you_go3"></a>4. SG500 - Stacking
+### <a name="there_you_go4"></a>4. SG500 - Stacking
 
