@@ -144,12 +144,8 @@ BILD
 <br>
 
 ### <a name="there_you_go7"></a>7.  Sonicwall LDAP User Import von Mac Server
-
 <br>
-
-
 ### Setup the SonicWALL for Open Directory 
-
 <br>
 * Go to Users > Settings. <br>
 * Change the authentication method to “LDAP + Local Users” and click the Configure button. <br>
@@ -239,12 +235,50 @@ NAT-T should be set to Disable.
 <br>
 ### <a name="there_you_go8"></a>8.  Sonicwall mit Gemalto Radius verbinden
 <br>
+### Radius Client im Gemalto Portal erfassen
 <br>
+Gehe im Gemalto Portal auf Virtual Servers -> COMMS -> Auth Nodes
 <br>
+BILD
 <br>
+Klicke auf ADD
 <br>
+BILD
 <br>
+und erstelle einen neuen Radius Client (Firewall, etc.) . Kopiere dir das generierte Passwort für später weg.
 <br>
+BILD
+<br>
+Anschliessend wird der eben hinzugefügte Node angezeigt. PS: In blau werden dir die zuständigen Radius Server angezeigt. Kopiere auch diese Informationen für später weg.
+<br>
+BILD
+<br>
+
+### Radius auf der Firewall erfassen
+<br>
+Erstelle zwei neue Adressobjekte
+<br>
+BILD
+<br>
+Erstelle nun eine neue Firewall Regel von WAN zu WAN
+<br>
+BILD
+<br>
+Anschliessend geht es bei den Benutzern weiter. Konfiguriere den Radius Server auf dem Security Gateway 😉. 
+<br>
+BILD
+<br>
+Gib anschliessend die Radius Server und das vorher wegkopierte Shared Secret ein
+<br>
+BILD
+<br>
+Und passe gegebenfalls die Gruppeneinstellungen an. 
+<br>
+BILD
+<br>
+Kontrolliere anschliessend, das die Radius Benutzer auch wirklich in der SSL-VPN Gruppe drin sind und Zugriff auf die entsprechenden Netzwerkressourcen haben.
+<br>
+BILD
 <br>
 <br>
 
