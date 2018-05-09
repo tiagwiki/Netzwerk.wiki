@@ -405,6 +405,10 @@ BILD
 
 <br>
 
+### NetExtender 8.6.260 (Bug)
+
+<br>
+
 Mit der NetExtender-Version 8.6.260 kann es unter Windows 10 vorkommen, dass der NE nach der Installation beschädigt ist. Folgende meldung erscheint:<br>
 "Damaged version of net extender detected on your system. Please re download net extender."
 <br>
