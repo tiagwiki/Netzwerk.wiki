@@ -26,7 +26,7 @@ Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal 
 <br>
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
 <br>
-![](C:\Users\hdz\Desktop\wikii\bild.png)
+BILD
 <br>
 Die Lizenzschlüssel werden in einem Hashwert angezeigt, der alle Lizenzen dieser Firewall enthält. Kopiere diesen Schlüssel.
 <br>
