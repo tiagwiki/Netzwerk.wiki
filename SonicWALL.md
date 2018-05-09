@@ -61,8 +61,35 @@ BILD
 ### <a name="there_you_go4"></a>4.  Interfaces Zonen DHCP
 
 <br>
+Neue Zonen konfigurieren/Regeln setzen.
+Network -> Zone
+<br>
+BILD
+<br>
+
+Die Einstellungen Übernehmen.
+
+Network -> Interfaces
+
+<br>
+BILD
+<br>
+
+Netzwerk Deaktiviere dein WLAN und lasse Dir über DHCP UBS ETH. eine entsprechende IP zuweisen
+
+
+Add Interface-> Gaeste_Wlan
+
+<br>
+BILD
+<br>
+BILD
+<br>
+
+
 <br>
 <br>
+
 
 ### <a name="there_you_go5"></a>5.  Objekte
 
