@@ -12,6 +12,7 @@
 ##   [12. NetExtender](#there_you_go12)
 
 <br>
+<img src="https://wiki.teleinformatik.ch/wiki/files/download/ffeb782a-67d6-4263-8ed4-da78b6ec2487">
 <br>
 <br>
 
