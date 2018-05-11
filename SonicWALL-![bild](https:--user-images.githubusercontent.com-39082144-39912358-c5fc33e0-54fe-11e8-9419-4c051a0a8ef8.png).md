@@ -1,4 +1,3 @@
-![bild](https://user-images.githubusercontent.com/39082144/39912358-c5fc33e0-54fe-11e8-9419-4c051a0a8ef8.png)
 
 <br>
 
