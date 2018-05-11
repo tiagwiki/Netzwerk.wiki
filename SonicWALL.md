@@ -1,3 +1,7 @@
+<img width="948" alt="bild1" src="https://user-images.githubusercontent.com/39080801/39910364-3ca65d7a-54f7-11e8-9904-ca285e7d2fff.png">
+
+<br>
+
 ##   [1.  Sonicwall registrieren](#there_you_go)
 ##   [2.  Lizenzen manuell importieren](#there_you_go2)
 ##   [3.  Grundkonfiguration Sonicwall](#there_you_go3)
