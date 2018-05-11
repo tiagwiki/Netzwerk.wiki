@@ -58,9 +58,6 @@ Network -> Zone
 <br>
 BILD
 <br>
-
-![bild](https://user-images.githubusercontent.com/39082144/39911066-4d7422e2-54fa-11e8-81c2-2ab37fce1eea.png)
-
 <br>
 
 Die Einstellungen Übernehmen.
