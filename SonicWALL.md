@@ -29,7 +29,7 @@ Die Lizenzschlüssel werden in einem Hashwert angezeigt, der alle Lizenzen diese
 <br>
 Gehe anschliessend in der Sonicwall under System -> Licenses und kopiere den Schlüssel unten in das grosse Feld.
 <br>
-BILD
+<img width="825" alt="bild3" src="https://user-images.githubusercontent.com/39080801/39910599-4ace3afc-54f8-11e8-9567-9fffba735c50.png">
 <br>
 Kontrolliere anschliessend unter System -> Status ob die Lizenzen korrekt übernommen wurden.
 <br>
