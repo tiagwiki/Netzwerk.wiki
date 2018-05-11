@@ -261,7 +261,7 @@ BILD
 <br>
 Erstelle zwei neue Adressobjekte
 <br>
-BILD
+TABELLE
 <br>
 Erstelle nun eine neue Firewall Regel von WAN zu WAN
 <br>
