@@ -1,7 +1,3 @@
-<img width="948" alt="bild1" src="https://user-images.githubusercontent.com/39080801/39910364-3ca65d7a-54f7-11e8-9904-ca285e7d2fff.png">
-
-<br>
-
 ##   [1.  Sonicwall registrieren](#there_you_go)
 ##   [2.  Lizenzen manuell importieren](#there_you_go2)
 ##   [3.  Grundkonfiguration Sonicwall](#there_you_go3)
@@ -35,7 +31,8 @@ Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal 
 <br>
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
 <br>
-BILD
+<img width="948" alt="bild" src="https://user-images.githubusercontent.com/39080801/39910314-fd3667d4-54f6-11e8-800d-f0c8ddbadc09.png">
+
 <br>
 Die Lizenzschlüssel werden in einem Hashwert angezeigt, der alle Lizenzen dieser Firewall enthält. Kopiere diesen Schlüssel.
 <br>
