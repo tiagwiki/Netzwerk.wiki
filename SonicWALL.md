@@ -19,13 +19,6 @@ Bild
 ![](https://i0.wp.com/edtechchris.com/wp-content/uploads/2017/02/firewall.png?resize=563%2C353)
 
 
-<img src="C:\Users\hdz\Desktop\wikii\Bild.JPG">
-
-<br>
-<br>
-
-## <a name="there_you_go"></a>1.  Sonicwall registrieren 
-
 <br>
 <br>
 <br>
