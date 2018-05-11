@@ -25,7 +25,7 @@ Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden
 <br>
 Die Lizenzschlüssel werden in einem Hashwert angezeigt, der alle Lizenzen dieser Firewall enthält. Kopiere diesen Schlüssel.
 <br>
-BILD
+<img width="858" alt="bild2" src="https://user-images.githubusercontent.com/39080801/39910578-37ab9b40-54f8-11e8-85ab-4f84fc09f310.png">
 <br>
 Gehe anschliessend in der Sonicwall under System -> Licenses und kopiere den Schlüssel unten in das grosse Feld.
 <br>
