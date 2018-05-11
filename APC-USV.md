@@ -13,7 +13,7 @@
 
 <br>
 
-#Netzwerk konfigurieren
+### Netzwerk konfigurieren
 
 <br>
 Suche die APC Management Karte mit einem IP Scanner im Netzwerk oder lies die IP-Adresse via Display auf der USV aus. Verbinde dich mit dem Benutzer und Passwort APC.
@@ -48,8 +48,9 @@ Das Passwort setzt eine gewisse Länge und Komplexität voraus. <br>
 BILD
 <br>
 
-#Verkauf/Batterie Datum eintragen
+### Verkauf/Batterie Datum eintragen
 
+<br>
 Trage unter Configuration -> UPS General das Installationsdatum ein
 <br>
 BILD
