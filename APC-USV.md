@@ -16,34 +16,34 @@
 ### Netzwerk konfigurieren
 
 <br>
-Suche die APC Management Karte mit einem IP Scanner im Netzwerk oder lies die IP-Adresse via Display auf der USV aus. Verbinde dich mit dem Benutzer und Passwort APC.
+
 <br>
-Configuration -> Network -> TCP/IP -> IPv4 Settings
-<br>
-BILD
-<br>
-Configuration -> Network -> DNS Configuration -> Settings
+
 <br>
 BILD
 <br>
-Configuration -> Network -> General -> Date / Time -> Mode
+
 <br>
 BILD
 <br>
-Configuration -> Network -> General -> Date / Time -> Daylite Savings
+
 <br>
 BILD
 <br>
-Anschliessend unter Control -> Network -> Reset/Reboot die Karte neu booten
+
 <br>
-Outlets aktivieren (Wenn Outlets off
+BILD
+<br>
+
+<br>
+
 <br>
 BILD
 BILD
 <br>
-Configuration -> Shutdown <br>
-Das Passwort setzt eine gewisse Länge und Komplexität voraus. <br>
-545+ApcUsv12344 hat bestens funktioniert und soll in der Doku vermerkt werden <br>
+<br>
+ <br>
+ <br>
 <br>
 BILD
 <br>
@@ -51,7 +51,7 @@ BILD
 ### Verkauf/Batterie Datum eintragen
 
 <br>
-Trage unter Configuration -> UPS General das Installationsdatum ein
+
 <br>
 BILD
 
