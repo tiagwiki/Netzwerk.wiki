@@ -15,7 +15,9 @@
 <br>
 <br>
 
-## <a name="there_you_go2"></a> 2.  Lizenzen manuell importieren <br>
+## <a name="there_you_go2"></a> 2.  Lizenzen manuell importieren 
+
+<br>
 Es kann vorkommen, dass Lizenzen auf der Sonicwall nicht korrekt mit dem Portal synchronisiert werden. In diesem Fall müssen die Lizenzschlüssel manuell importiert werden. 
 <br>
 Gehe dazu ins mysonicwall Portal und öffne die Detailansicht der entsprechenden Firewall. Klicke anschliessend auf das Schlüsselsymbol bei der manuellen Lizenzenverwaltung.
